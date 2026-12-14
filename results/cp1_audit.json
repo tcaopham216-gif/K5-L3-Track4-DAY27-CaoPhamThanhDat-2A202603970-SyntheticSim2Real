@@ -1,0 +1,91 @@
+{
+  "honest_split_metrics": {
+    "overall": {
+      "precision": 0.923345,
+      "recall": 0.866013,
+      "f1": 0.893761,
+      "count": 612
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.988889,
+        "recall": 0.988889,
+        "f1": 0.988889,
+        "count": 360
+      },
+      "day_occluded": {
+        "precision": 1.0,
+        "recall": 0.916667,
+        "f1": 0.956522,
+        "count": 72
+      },
+      "night_clear": {
+        "precision": 0.909091,
+        "recall": 1.0,
+        "f1": 0.952381,
+        "count": 60
+      },
+      "night_rain": {
+        "precision": 0.585366,
+        "recall": 0.4,
+        "f1": 0.475248,
+        "count": 120
+      }
+    },
+    "macro_recall": 0.826389
+  },
+  "leaky_split_metrics": {
+    "overall": {
+      "precision": 0.959091,
+      "recall": 0.976852,
+      "f1": 0.96789,
+      "count": 432
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.972789,
+        "recall": 0.993056,
+        "f1": 0.982818,
+        "count": 288
+      },
+      "day_occluded": {
+        "precision": 0.962963,
+        "recall": 0.928571,
+        "f1": 0.945455,
+        "count": 56
+      },
+      "night_clear": {
+        "precision": 0.956522,
+        "recall": 1.0,
+        "f1": 0.977778,
+        "count": 44
+      },
+      "night_rain": {
+        "precision": 0.869565,
+        "recall": 0.909091,
+        "f1": 0.888889,
+        "count": 44
+      }
+    },
+    "macro_recall": 0.957679
+  },
+  "night_rain_optimism_gap": 0.509091,
+  "honest_leakage_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  },
+  "leaky_leakage_check": {
+    "shared_scene_count": 216,
+    "leaked_val_frames": 432,
+    "leaked_val_ratio": 1.0,
+    "has_leakage": true
+  },
+  "group_scene_split_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  }
+}
